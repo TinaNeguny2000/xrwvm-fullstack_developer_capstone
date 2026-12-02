@@ -16,7 +16,7 @@ class CarMake(models.Model):
 # Car Model model
 class CarModel(models.Model):
     car_make = models.ForeignKey(CarMake, on_delete=models.CASCADE)
-    dealer_id = models.IntegerField(default=1) 
+    dealer_id = models.IntegerField(default=1)
     name = models.CharField(max_length=100)
 
     CAR_TYPES = [
@@ -37,4 +37,4 @@ class CarModel(models.Model):
 
     def __str__(self):
         return f"{self.car_make.name} - {self.name} ({self.year})"
-        
+
