@@ -29,8 +29,8 @@ SECRET_KEY =\
 DEBUG = True
 
 ALLOWED_HOSTS = [
-	"localhost", "https://phongng2023-8000.theianext-0-l
-	abs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai"
+	"localhost", 
+	"phongng2023-8000.theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai",
 ]
 CSRF_TRUSTED_ORIGINS = [
     "https://phongng2023-8000.theianext-0-labs-prod-misc-tools-us-east-0.p
