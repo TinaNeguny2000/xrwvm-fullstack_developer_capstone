@@ -28,8 +28,11 @@ SECRET_KEY =\
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost','https://phongng2023-8000.
-theianext-0-labs-prod-misc-tools-us-east-0.proxy.cognitiveclass.ai']
+ALLOWED_HOSTS = [
+	'localhost',
+	'https://phongng2023-8000.theianext-0-labs-prod-misc-tools-us-east-0.
+	proxy.cognitiveclass.ai'
+]
 CSRF_TRUSTED_ORIGINS = [
     "https://phongng2023-8000.theianext-0-labs-prod-misc-tools-us-east-0.
 	proxy.cognitiveclass.ai",
@@ -37,7 +40,7 @@ CSRF_TRUSTED_ORIGINS = [
 	proxy.cognitiveclass.ai",
     "https://*.theiadockernext-0-labs-prod-theiak8s-4-tor01.proxy.cognitiveclass.ai",
     "https://*.proxy.cognitiveclass.ai",
-    ]
+]
 
 REST_FRAMEWORK = {
     'DEFAULT_AUTHENTICATION_CLASSES': [],
