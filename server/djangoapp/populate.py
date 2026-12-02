@@ -34,4 +34,3 @@ def initiate():
 
     for item in model_data:
         CarModel.objects.create(**item)
-
